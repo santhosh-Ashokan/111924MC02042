@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Simple URL Shortener</h1>
+    <form id="shortenForm">
+      <label>Original URL
+        <input type="url" id="url" placeholder="https://example.com" required />
+      </label>
+      <label>Custom code (optional)
+        <input type="text" id="custom" placeholder="mycode" />
+      </label>
+      <button type="submit">Shorten</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <p>Short URL: <a id="shortLink" target="_blank" rel="noopener"></a></p>
+      <p>Code: <span id="code"></span></p>
+    </div>
+
+    <section>
+    
+      <button id="refresh">Refresh list</button>
+      <ul id="list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
